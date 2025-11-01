@@ -1,5 +1,6 @@
 # Changelog
 
+## Mike added backup folder 
 ## [2.0.2](https://github.com/mdvorak/ha-addon-jellyfin/compare/v2.0.1...v2.0.2) (2025-10-27)
 
 
